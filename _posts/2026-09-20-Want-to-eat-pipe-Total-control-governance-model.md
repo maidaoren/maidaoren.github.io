@@ -1,6 +1,6 @@
 ---
 layout: post
-title: '想吃管：全控型治理模型'
+title: '中国极权统治的运行机制：想吃管全控型治理模型'
 date: 2026-09-20
 sticky: true
 sticky_order: 1
